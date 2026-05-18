@@ -2,7 +2,37 @@
 
 <div align="center">
 
-[🔗 Website](https://www.qubrid.com/) • [📖 Docs](https://docs.platform.qubrid.com/) • [🧪 Playground](https://platform.qubrid.com/playground) • [🗝️ API Key](https://platform.qubrid.com/api-keys) • [📚 Blog](https://www.qubrid.com/blog-news)
+<p align="center">
+
+<a href="https://platform.qubrid.com/api-keys">
+  <img src="https://img.shields.io/badge/Get%20Free%20API%20Key-111111?style=for-the-badge&logo=lightning&logoColor=00FF99" />
+</a>
+
+<a href="https://platform.qubrid.com/playground">
+  <img src="https://img.shields.io/badge/Launch%20Playground-111111?style=for-the-badge&logo=rocket&logoColor=8B5CF6" />
+</a>
+
+</p>
+
+<p align="center">
+  <img 
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=24&pause=2200&color=4C1D95&center=true&vCenter=true&width=1100&lines=From+$5+to+$5B+-+AI+Infrastructure+for+All;One+API+for+All+Models;No+need+to+sign+up+with+multiple+model+providers;Get+started+with+just+$5+deposit;Access+B300%2C+B200%2C+H200%2C+H100%2C+A100+and+more;GPU+instances+starting+at+$1.22%2Fhr" 
+  />
+</p>
+
+<a href="https://www.qubrid.com/">
+  <img src="https://img.shields.io/badge/Website-0A66FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://docs.platform.qubrid.com/">
+  <img src="https://img.shields.io/badge/Docs-5B5BD6?style=for-the-badge&logo=gitbook&logoColor=white" />
+</a>
+
+<a href="https://www.qubrid.com/blog-news">
+  <img src="https://img.shields.io/badge/Blog-FF6B35?style=for-the-badge&logo=hashnode&logoColor=white" />
+</a>
+
+</p>
 
 One fullstack platform for **Compute**, **Inference**, **Fine-tuning**, and **RAG** on **Open Source Models**.
 </div>
