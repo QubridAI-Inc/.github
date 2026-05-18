@@ -4,13 +4,7 @@
 
 <p align="center">
 
-<a href="https://platform.qubrid.com/api-keys">
-  <img src="https://img.shields.io/badge/Get%20Free%20API%20Key-111111?style=for-the-badge&logo=lightning&logoColor=00FF99" />
-</a>
-
-<a href="https://platform.qubrid.com/playground">
-  <img src="https://img.shields.io/badge/Launch%20Playground-111111?style=for-the-badge&logo=rocket&logoColor=8B5CF6" />
-</a>
+[![Get Free API Key](https://img.shields.io/badge/Get_Free_API_Key-14C38E?style=for-the-badge&logo=keycdn&logoColor=ffffff&labelColor=14C38E)](https://platform.qubrid.com) [![Launch Playground](https://img.shields.io/badge/Launch_Playground-8B5CF6?style=for-the-badge&logo=rocket&logoColor=ffffff&labelColor=8B5CF6)](https://platform.qubrid.com/playground)
 
 </p>
 
