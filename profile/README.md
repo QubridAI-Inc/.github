@@ -34,7 +34,7 @@ One fullstack platform for **Compute**, **Inference**, **Fine-tuning**, and **RA
 
 ## 🚀 Model Gallery
 
-<div align="left">
+<div align="center">
 
 
 <table style="width:100%; table-layout:fixed;">
