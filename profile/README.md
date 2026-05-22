@@ -1,5 +1,3 @@
-<img src="https://media.licdn.com/dms/image/v2/D5616AQFMZiceZmIk3w/profile-displaybackgroundimage-shrink_350_1400/B56ZxSosFgIAAY-/0/1770912925987?e=1779321600&v=beta&t=lqD00bRGiWbimnteRnv8-rD3lRY_iSgC9q27asd2syQ" width="100%"/>
-
 <div align="center">
 
 <p align="center">
