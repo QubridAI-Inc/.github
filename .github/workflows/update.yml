@@ -1,0 +1,35 @@
+name: Update pages from qubrid.com
+on:
+  schedule:
+    - cron: "17 9 * * *"     # every day, early morning in New York
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [update.py, .github/workflows/update.yml]
+permissions: {}
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write        # commit the new GitHub page
+      id-token: write        # prove to Hugging Face who this is, without a stored token
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 update.py profile .
+      - name: Save the changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile huggingface
+          git diff --cached --quiet || { git commit -m "Update from qubrid.com" && git push; }
+      - uses: huggingface/hub-sync@0a256d5f9129c1073dcd6ed93daf1a501cf98462 # v0.4.0
+        with:
+          github_repo_id: ${{ github.repository }}
+          huggingface_repo_id: QubridAI/README
+          repo_type: space
+          subdirectory: huggingface
+          include: README.md
+          delete_removed: false
+          trusted_publishing: true
