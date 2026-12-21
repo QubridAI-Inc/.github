@@ -46,7 +46,7 @@ Usage is prepaid, from $5, with no subscription and no fee when credits are adde
 | [DeepSeek V4.1 Flash](https://www.qubrid.com/models/deepseek-v4.1-flash) | DeepSeek | 1M | $0.36 / $1.42 | `deepseek-v4.1-flash` |
 | [Gemma 4 31B](https://www.qubrid.com/models/gemma-4-31b) | Google | 32K | $0.085 / $0.32 | `google/gemma-4-31B-it` |
 
-[See all 66 current models from 10 makers](https://github.com/QubridAI-Inc/qubrid-cookbook/blob/main/MODELS.md)
+[See all 67 current models from 10 makers](https://github.com/QubridAI-Inc/qubrid-cookbook/blob/main/MODELS.md)
 
 ## Code to copy
 
